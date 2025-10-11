@@ -1,0 +1,45 @@
+/* Styling for the body element */
+body {
+  font-family: Arial, sans-serif; /* Sets a common sans-serif font */
+  margin: 20px; /* Adds space around the body content */
+  background-color: #f4f4f4; /* Light gray background */
+  color: #333; /* Dark gray text color */
+}
+
+/* Styling for headings (h1) */
+h1 {
+  color: #0056b3; /* Blue heading color */
+  text-align: center; /* Centers the text */
+  margin-bottom: 30px; /* Space below the heading */
+}
+
+/* Styling for paragraphs (p) */
+p {
+  line-height: 1.6; /* Increases line spacing for readability */
+  margin-bottom: 15px; /* Space below paragraphs */
+}
+
+/* Styling for a specific class (e.g., for a highlighted box) */
+.highlight-box {
+  background-color: #e9ecef; /* Light gray background for the box */
+  border: 1px solid #ced4da; /* Subtle border */
+  padding: 20px; /* Inner spacing */
+  border-radius: 5px; /* Slightly rounded corners */
+  margin-top: 20px; /* Space above the box */
+}
+
+/* Styling for a button */
+button {
+  background-color: #28a745; /* Green background */
+  color: white; /* White text */
+  padding: 10px 20px; /* Inner spacing */
+  border: none; /* Removes default border */
+  border-radius: 4px; /* Rounded corners */
+  cursor: pointer; /* Changes cursor to a pointer on hover */
+  font-size: 16px; /* Larger font size */
+}
+
+/* Styling for a button on hover */
+button:hover {
+  background-color: #218838; /* Darker green on hover */
+}
